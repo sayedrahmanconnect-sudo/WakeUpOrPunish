@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed State: Filled -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/neon_cyan" />
+            <corners android:radius="4dp" />
+            <stroke android:width="2dp" android:color="@color/neon_cyan" />
+        </shape>
+    </item>
+    
+    <!-- Default State: Outlined -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#1A00E5FF" /> <!-- Slight tint -->
+            <corners android:radius="4dp" />
+            <stroke android:width="2dp" android:color="@color/neon_cyan" />
+        </shape>
+    </item>
+</selector>

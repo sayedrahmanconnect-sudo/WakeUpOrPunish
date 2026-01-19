@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/titanium_black"
+    tools:context=".MainActivity">
+
+    <!-- Hexagonal or Grid pattern overlay could be added here if using images, 
+         for now we stick to code-only tech styling -->
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        
+        <!-- Tech Border implementation via nested layout equivalent to new drawable -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_tech_card"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:text="[ SYSTEM_BOOT_SEQUENCE ]"
+                android:textColor="@color/neon_cyan"
+                android:textSize="14sp"
+                android:alpha="0.7"
+                android:gravity="center"
+                 />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:fontFamily="monospace"
+                android:text="5 AM PROTOCOL"
+                android:textColor="@color/neon_pink"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:shadowColor="@color/neon_pink"
+                android:shadowDx="0"
+                android:shadowDy="0"
+                android:shadowRadius="10"/>
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="monospace"
+                android:text="&gt; STATUS: INACTIVE"
+                android:textAlignment="center"
+                android:textColor="@color/neon_green"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/enableButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="48dp"
+                android:background="@drawable/bg_tech_button"
+                app:backgroundTint="@null"
+                android:fontFamily="monospace"
+                android:text="INITIATE_PROTOCOL.EXE"
+                android:textColor="@color/neon_cyan"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/cancelButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_tech_button"
+                app:backgroundTint="@null"
+                android:fontFamily="monospace"
+                android:text="ABORT (FAIL)"
+                android:textColor="@color/error_red" />
+
+            <Button
+                android:id="@+id/testButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_tech_button"
+                app:backgroundTint="@null"
+                android:fontFamily="monospace"
+                android:text="RUN_DIAGNOSTIC (TEST)"
+                android:textColor="@color/neon_green" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
